@@ -1,0 +1,7 @@
+{
+  "name": "yuanqingsong2024-skills",
+  "owner": { "name": "yuanqingsong2024" },
+  "plugins": [
+    { "name": "skill-md-quick-security-check", "source": "./" }
+  ]
+}

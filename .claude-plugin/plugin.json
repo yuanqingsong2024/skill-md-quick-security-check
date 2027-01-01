@@ -1,0 +1,11 @@
+{
+  "name": "skill-md-quick-security-check",
+  "displayName": "SKILL.md Quick Security Check",
+  "version": "1.0.0",
+  "description": "Fast five-pattern security check on a third-party SKILL.md before you install it.",
+  "author": { "name": "yuanqingsong2024", "url": "https://github.com/yuanqingsong2024" },
+  "homepage": "https://skillmdvalidator.com",
+  "repository": "https://github.com/yuanqingsong2024/skill-md-quick-security-check",
+  "license": "MIT",
+  "keywords": ["security", "skill-md", "agent-skills"]
+}

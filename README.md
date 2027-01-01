@@ -13,6 +13,11 @@ It returns a short do-not-install / fix-first / safe-to-read-further
 result with line numbers. Mechanical checks only — a file can pass all
 five and still contain harmful instructions in plain language.
 
+## Install in Claude Code
+
+    claude plugin marketplace add yuanqingsong2024/skill-md-quick-security-check
+    claude plugin install skill-md-quick-security-check@yuanqingsong2024-skills
+
 **Full version:** the SKILL.md Security Auditor adds the semantic
 review (does every instruction serve the skill's stated purpose?),
 permission-budget and data-flow analysis, persistence and
