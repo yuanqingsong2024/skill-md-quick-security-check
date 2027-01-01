@@ -1,5 +1,7 @@
 # SKILL.md Quick Security Check (free)
 
+[![Listed on SkillMaxx](https://skillmaxx.gilventures.ai/badges/skill-md-quick-security-check.svg)](https://skillmaxx.gilventures.ai/skills/skill-md-quick-security-check/)
+
 A fast five-pattern security check for a third-party SKILL.md, before
 you install it:
 
